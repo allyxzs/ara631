@@ -1,0 +1,15 @@
+{"tipo":"pedido","id":"P1001","cliente":"Ana Ribeiro","valor":250.00,"data":"2026-12-10","meio":"pix"}
+{"tipo":"pedido","id":"P1002","cliente":"Bruno Sales","valor":499.90,"data":"2026-12-10","meio":"cartao"}
+{"tipo":"pedido","id":"P1003","cliente":"Carla Nunes","valor":180.00,"data":"2026-12-11","meio":"boleto"}
+{"tipo":"pedido","id":"P1004","cliente":"Diego Prado","valor":320.00,"data":"2026-12-11","meio":"pix"}
+{"tipo":"pedido","id":"P1005","cliente":"Elisa Moura","valor":89.90,"data":"2026-12-12","meio":"cartao"}
+{"tipo":"pedido","id":"P1006","cliente":"Fabio Leal","valor":150.00,"data":"2026-12-12","meio":"pix"}
+{"tipo":"pedido","id":"P1007","cliente":"Gabi Freitas","valor":210.00,"data":"2026-12-12","meio":"boleto"}
+{"tipo":"recebimento","id":"R1","meio":"pix","valor":250.00,"data":"2026-12-10","referencia":"P1001","pagador":"Ana Ribeiro"}
+{"tipo":"recebimento","id":"R2","meio":"cartao","valor":499.90,"data":"2026-12-10","referencia":"P1002","pagador":"Bruno Sales"}
+{"tipo":"recebimento","id":"R3","meio":"boleto","valor":180.00,"data":"2026-12-12","referencia":"P1003","pagador":"Carla Nunes"}
+{"tipo":"recebimento","id":"R4","meio":"pix","valor":320.00,"data":"2026-12-12","pagador":"Diego Prado"}
+{"tipo":"recebimento","id":"R5","meio":"cartao","valor":89.90,"data":"2026-12-12","referencia":"P1005","pagador":"Elisa Moura"}
+{"tipo":"recebimento","id":"R6","meio":"boleto","valor":200.00,"data":"2026-12-13","referencia":"P1007","pagador":"Gabi Freitas"}
+{"tipo":"recebimento","id":"R7","meio":"pix","valor":75.00,"data":"2026-12-13","pagador":"Desconhecido"}
+{"tipo":"recebimento","id":"R1","meio":"pix","valor":250.00,"data":"2026-12-10","referencia":"P1001","pagador":"Ana Ribeiro"}

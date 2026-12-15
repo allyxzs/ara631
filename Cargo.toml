@@ -1,0 +1,18 @@
+[package]
+name = "ara631"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 631 Ponte de Pagamentos — Pix, cartões e boletos reconciliados, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara631"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara631"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false

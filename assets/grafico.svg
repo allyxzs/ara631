@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="'Courier New', monospace">
+<rect width="720" height="400" fill="#f7efda"/>
+<rect x="12" y="12" width="696" height="376" fill="none" stroke="#8a6a35" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="40" y="50" font-size="23" fill="#33302a">ARA 631 — Ponte de Pagamentos</text>
+<text x="40" y="78" font-size="14" fill="#6a6558">demo local: 5 conciliados · 2 divergências · 2 pendentes · líquido R$ 1.590,18</text>
+<text x="40" y="129" font-size="15" fill="#33302a">pix</text>
+<rect x="150" y="112" width="400" height="24" rx="3" fill="#2e7d6b"/>
+<text x="562" y="129" font-size="15" fill="#33302a">R$ 645,00</text>
+<text x="40" y="171" font-size="15" fill="#33302a">cartao</text>
+<rect x="150" y="154" width="354" height="24" rx="3" fill="#b5533c"/>
+<text x="516" y="171" font-size="15" fill="#33302a">R$ 572,16</text>
+<text x="40" y="213" font-size="15" fill="#33302a">boleto</text>
+<rect x="150" y="196" width="231" height="24" rx="3" fill="#c9932b"/>
+<text x="393" y="213" font-size="15" fill="#33302a">R$ 373,02</text>
+<text x="40" y="264" font-size="14" fill="#6a6558">líquido por meio (bruto menos taxas, dados fictícios de dez/2026)</text>
+</svg>
